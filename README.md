@@ -14,10 +14,6 @@ Most of my favorite repositories are private, but here are a few I’m proud of:
 - **flix**
 - **web-portfolio**
 
-## 📊 GitHub Stats
-
-[![Haraldwangsvik's GitHub stats](https://github-stats-extended.vercel.app/api?username=Haraldwangsvik)](https://github.com/stats-organization/github-stats-extended)
-
 ## 📫 Contact Me
 
 - **LinkedIn:** [Harald Wangsvik Fredriksen](https://www.linkedin.com/in/harald-wangsvik-fredriksen/)
