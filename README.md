@@ -16,10 +16,7 @@ Most of my favorite repositories are private, but here are a few I’m proud of:
 
 ## 📊 GitHub Stats
 
-![Haraldwangsvik's GitHub stats](https://github-stats-extended.vercel.app/api?username=Haraldwangsvik&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Haraldwangsvik&layout=compact&theme=radical)
-![trophy](https://github-profile-trophy.vercel.app/?username=Haraldwangsvik)
-![Visitor Badge](https://komarev.com/ghpvc/?username=Haraldwangsvik)
+[![Haraldwangsvik's GitHub stats](https://github-stats-extended.vercel.app/api?username=Haraldwangsvik)](https://github.com/stats-organization/github-stats-extended)
 
 ## 📫 Contact Me
 
